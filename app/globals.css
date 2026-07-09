@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #050505;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: #f8f8f8;
+}
+
+::selection {
+  background: #ff6a00;
+  color: #050505;
+}
+
+a {
+  text-decoration: none;
+}
